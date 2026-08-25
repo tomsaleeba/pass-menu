@@ -15,5 +15,6 @@ else
   fzf \
     -q "$(cat $lastSelectionFile)" \
     --bind "enter:execute-silent(echo {} > $lastSelectionFile)+accept" \
-    --bind "ctrl-w:backward-kill-word"
+    --bind "ctrl-w:backward-kill-word" \
+    --bind "ctrl-k:kill-line"
 fi
